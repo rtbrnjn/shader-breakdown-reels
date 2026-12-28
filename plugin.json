@@ -1,0 +1,18 @@
+{
+  "name": "shader-breakdown-reels",
+  "displayName": "3D Shader & Breakdown Reels",
+  "version": "1.1.0",
+  "description": "End-to-end production of 9:16 vertical 3D WebGL2 + HyperFrames explainer reels: 11-prompt photorealism shader breakdowns and hybrid 2D mascot + 3D object-led dioramas with Gemini Puck VO, procedural SFX, and deterministic rendering.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Ritob Rinjani",
+    "url": "https://github.com/rtbrnjn"
+  },
+  "homepage": "https://github.com/rtbrnjn/shader-breakdown-reels",
+  "repository": "https://github.com/rtbrnjn/shader-breakdown-reels",
+  "suggestedPrompts": [
+    "Buat video 9:16 breakdown 11 prompt realistis 3D untuk kamera klasik di meja studio",
+    "Buat YouTube Shorts 30 detik hybrid 2D maskot dan 3D diorama tentang cara kerja sinyal GPS",
+    "Recreate gaya video breakdown shader 3D ini menjadi komposisi HyperFrames lengkap dengan VO Gemini Puck"
+  ]
+}
